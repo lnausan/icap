@@ -12,9 +12,6 @@ import Footer from './components/Footer';
 import '@fontsource/dancing-script';
 import '@fontsource/sacramento';
 
-
-
-
 function App() {
   return (
     <>
