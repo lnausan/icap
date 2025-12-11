@@ -132,6 +132,26 @@ const Header = () => {
           >
             Cursos
           </Button>
+          <Button
+            onClick={() => navigate('/mentorias')}
+            sx={{
+              padding: '0.8rem 3rem',
+              background: 'rgba(255, 255, 255, 0.3)',
+              color: '#fff',
+              borderRadius: '25px',
+              fontWeight: 'bold',
+              textTransform: 'none',
+              '&:hover': { background: 'rgba(255, 255, 255, 0.5)' },
+              outline: 'none',
+              boxShadow: 'none',
+              '&:focus': {
+                outline: 'none',
+                boxShadow: 'none',
+              },
+            }}
+          >
+            Mentorias
+          </Button>
         </Box>
 
         {/* Menú móvil */}
@@ -221,6 +241,36 @@ const Header = () => {
               }}
             >
               Cursos
+            </ListItem>
+            {/* Botón "Mentorias" dentro del Drawer */}
+            <ListItem
+              button
+              onClick={() => {
+                navigate('/mentorias');
+                setDrawerOpen(false);
+              }}
+              sx={{
+                fontFamily: "'Poppins', sans-serif",
+                fontWeight: 700,
+                textAlign: 'center',
+                backgroundColor: 'rgba(255, 255, 255, 0.3)',
+                color: '#fff',
+                borderRadius: '25px',
+                padding: '0.8rem 1.5rem',
+                marginTop: '1rem',
+                '&:hover': {
+                  backgroundColor: 'rgba(255, 255, 255, 0.5)',
+                  color: '#000',
+                },
+                outline: 'none',
+                boxShadow: 'none',
+                '&:focus': {
+                  outline: 'none',
+                  boxShadow: 'none',
+                },
+              }}
+            >
+              Mentorias
             </ListItem>
           </List>
         </Drawer>

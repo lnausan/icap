@@ -9,6 +9,7 @@ import CTASection from './components/CTASection';
 import Founders from './components/Founders';
 import Footer from './components/Footer';
 import Workshops from './components/Workshops';
+import Mentoria from './components/Mentoria';
 import '@fontsource/dancing-script';
 import '@fontsource/sacramento';
 
@@ -32,11 +33,20 @@ const WorkshopsPage = () => (
   </>
 );
 
+const MentoriaPage = () => (
+  <>
+    <Header />
+    <Mentoria />
+    <Footer />
+  </>
+);
+
 function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/workshops" element={<WorkshopsPage />} />
+      <Route path="/mentorias" element={<MentoriaPage />} />
     </Routes>
   );
 }

@@ -257,6 +257,247 @@ const Workshops = () => {
                 atividades avaliativas.
               </Typography>
 
+              <SectionTitle>Investimento e Formas de Pagamento</SectionTitle>
+              <Box
+                sx={{
+                  backgroundColor: 'rgba(255, 255, 255, 0.02)',
+                  border: '1px solid rgba(255, 255, 255, 0.06)',
+                  borderRadius: '10px',
+                  padding: '16px',
+                  marginBottom: '16px',
+                }}
+              >
+                {/* Estrutura de Preços */}
+                <Box
+                  sx={{
+                    backgroundColor: 'rgba(255, 75, 92, 0.15)',
+                    border: '1px solid rgba(255, 75, 92, 0.3)',
+                    borderRadius: '8px',
+                    padding: '14px',
+                    marginBottom: '20px',
+                  }}
+                >
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 700,
+                      fontSize: '1.1rem',
+                      marginBottom: '12px',
+                      textAlign: 'center',
+                    }}
+                  >
+                    💰 Investimento
+                  </Typography>
+                  
+                  <Box sx={{ marginBottom: '12px' }}>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        opacity: 0.8,
+                        fontSize: '0.9rem',
+                        textDecoration: 'line-through',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      Preço original: R$ 600
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 700,
+                        fontSize: '1.3rem',
+                        color: '#ff4b5c',
+                        marginBottom: '8px',
+                      }}
+                    >
+                      🔥 Promoção até 31/12: R$ 420
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontSize: '0.85rem',
+                        opacity: 0.9,
+                      }}
+                    >
+                      30% OFF — Economia de R$ 180
+                    </Typography>
+                  </Box>
+
+                  <Box
+                    sx={{
+                      marginTop: '12px',
+                      paddingTop: '12px',
+                      borderTop: '1px solid rgba(255, 255, 255, 0.2)',
+                    }}
+                  >
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 600,
+                        fontSize: '0.95rem',
+                        marginBottom: '8px',
+                      }}
+                    >
+                      🌟 Combo Completo (Amor + Luto):
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        opacity: 0.8,
+                        fontSize: '0.9rem',
+                        textDecoration: 'line-through',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      De R$ 1.200
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 700,
+                        fontSize: '1.2rem',
+                        color: '#ff4b5c',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      Por R$ 756
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontSize: '0.85rem',
+                        opacity: 0.9,
+                      }}
+                    >
+                      30% OFF em cada curso + 10% extra no combo
+                      <br />
+                      Economia total: R$ 444
+                    </Typography>
+                  </Box>
+                </Box>
+
+                <Typography
+                  variant="body2"
+                  sx={{
+                    fontFamily: "'Poppins', sans-serif",
+                    opacity: 0.9,
+                    marginBottom: '12px',
+                    fontWeight: 600,
+                  }}
+                >
+                  Para facilitar sua inscrição, oferecemos três modalidades de pagamento:
+                </Typography>
+
+                <Box sx={{ marginBottom: '16px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#ff4b5c',
+                    }}
+                  >
+                    1) Cartão de Crédito
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Parcelamento em até 12x</li>
+                    <li>Seguro e prático</li>
+                    <li>A inscrição é confirmada na hora</li>
+                    <li>O acesso ao curso é liberado somente na data de início das aulas</li>
+                  </Box>
+                </Box>
+
+                <Box sx={{ marginBottom: '16px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#ff4b5c',
+                    }}
+                  >
+                    2) PIX (à vista)
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Pagamento rápido e sem taxas</li>
+                    <li>Confirmação manual da matrícula pela equipe</li>
+                    <li>Acesso liberado apenas quando o curso iniciar</li>
+                  </Box>
+                </Box>
+
+                <Box sx={{ marginBottom: '12px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#ff4b5c',
+                    }}
+                  >
+                    3) Cartão de Débito
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Pagamento à vista</li>
+                    <li>Confirmação manual pela equipe</li>
+                    <li>Acesso disponibilizado somente na data de início</li>
+                  </Box>
+                </Box>
+
+                <Box
+                  sx={{
+                    marginTop: '12px',
+                    padding: '10px',
+                    backgroundColor: 'rgba(255, 75, 92, 0.1)',
+                    borderRadius: '8px',
+                    border: '1px solid rgba(255, 75, 92, 0.2)',
+                  }}
+                >
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      fontSize: '0.9rem',
+                    }}
+                  >
+                    🔒 Importante:
+                  </Typography>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                      fontSize: '0.9rem',
+                      marginTop: '4px',
+                    }}
+                  >
+                    A matrícula garante sua vaga. O acesso ao ambiente é liberado somente na data oficial de abertura da turma.
+                  </Typography>
+                </Box>
+              </Box>
+
               <SectionTitle>Cronograma</SectionTitle>
               <Box
                 sx={{
@@ -276,6 +517,9 @@ const Workshops = () => {
                   </Typography>
                   <Typography sx={{ fontFamily: "'Poppins', sans-serif", opacity: 0.9 }}>
                     60h · 05/02/2026 → 25/06/2026
+                  </Typography>
+                  <Typography sx={{ fontFamily: "'Poppins', sans-serif", opacity: 0.9 }}>
+                    Quintas · 18h–21h · 19 encontros síncronos + 1 assíncrono
                   </Typography>
                 </Box>
                 <Box>
@@ -311,6 +555,78 @@ const Workshops = () => {
                   label="Quintas-feiras · noite"
                   sx={{ backgroundColor: 'rgba(255, 75, 92, 0.16)', color: '#fff' }}
                 />
+              </Box>
+
+              <Box
+                sx={{
+                  backgroundColor: 'rgba(255, 255, 255, 0.02)',
+                  border: '1px solid rgba(255, 255, 255, 0.06)',
+                  borderRadius: '10px',
+                  padding: '10px 14px',
+                  marginBottom: '16px',
+                }}
+              >
+                <Typography
+                  sx={{
+                    fontFamily: "'Poppins', sans-serif",
+                    fontWeight: 600,
+                    marginBottom: '8px',
+                  }}
+                >
+                  Datas por mês (2026)
+                </Typography>
+                <Grid container spacing={1.5}>
+                  {[
+                    {
+                      mes: 'Fevereiro',
+                      datas: ['05/02', '12/02', '19/02 — Pausa Carnaval', '26/02'],
+                    },
+                    {
+                      mes: 'Março',
+                      datas: ['05/03', '12/03', '19/03', '26/03'],
+                    },
+                    {
+                      mes: 'Abril',
+                      datas: ['02/04', '09/04', '16/04', '23/04', '30/04'],
+                    },
+                    {
+                      mes: 'Maio',
+                      datas: ['07/05', '14/05', '21/05', '28/05'],
+                    },
+                    {
+                      mes: 'Junho',
+                      datas: ['04/06 — Atividade assíncrona (Corpus Christi)', '11/06', '18/06', '25/06 — Encerramento'],
+                    },
+                  ].map((item) => (
+                    <Grid item xs={12} sm={6} md={4} key={item.mes}>
+                      <Typography
+                        sx={{
+                          fontFamily: "'Poppins', sans-serif",
+                          fontWeight: 600,
+                          color: '#f5b942',
+                        }}
+                      >
+                        {item.mes}
+                      </Typography>
+                      <Typography
+                        component="ul"
+                        sx={{
+                          listStyle: 'none',
+                          padding: 0,
+                          margin: 0,
+                          fontFamily: "'Poppins', sans-serif",
+                          opacity: 0.9,
+                        }}
+                      >
+                        {item.datas.map((data) => (
+                          <li key={data} style={{ marginBottom: '4px' }}>
+                            {data}
+                          </li>
+                        ))}
+                      </Typography>
+                    </Grid>
+                  ))}
+                </Grid>
               </Box>
 
               {/* Formulário de inscrição - Clínica do Amor */}
@@ -568,6 +884,247 @@ const Workshops = () => {
                 Certificado ICAP — 60h, conforme carga horária e atividades
                 entregues.
               </Typography>
+
+              <SectionTitle>Investimento e Formas de Pagamento</SectionTitle>
+              <Box
+                sx={{
+                  backgroundColor: 'rgba(255, 255, 255, 0.02)',
+                  border: '1px solid rgba(255, 255, 255, 0.06)',
+                  borderRadius: '10px',
+                  padding: '16px',
+                  marginBottom: '16px',
+                }}
+              >
+                {/* Estrutura de Preços */}
+                <Box
+                  sx={{
+                    backgroundColor: 'rgba(245, 185, 66, 0.15)',
+                    border: '1px solid rgba(245, 185, 66, 0.3)',
+                    borderRadius: '8px',
+                    padding: '14px',
+                    marginBottom: '20px',
+                  }}
+                >
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 700,
+                      fontSize: '1.1rem',
+                      marginBottom: '12px',
+                      textAlign: 'center',
+                    }}
+                  >
+                    💰 Investimento
+                  </Typography>
+                  
+                  <Box sx={{ marginBottom: '12px' }}>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        opacity: 0.8,
+                        fontSize: '0.9rem',
+                        textDecoration: 'line-through',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      Preço original: R$ 600
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 700,
+                        fontSize: '1.3rem',
+                        color: '#f5b942',
+                        marginBottom: '8px',
+                      }}
+                    >
+                      🔥 Promoção até 31/12: R$ 420
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontSize: '0.85rem',
+                        opacity: 0.9,
+                      }}
+                    >
+                      30% OFF — Economia de R$ 180
+                    </Typography>
+                  </Box>
+
+                  <Box
+                    sx={{
+                      marginTop: '12px',
+                      paddingTop: '12px',
+                      borderTop: '1px solid rgba(255, 255, 255, 0.2)',
+                    }}
+                  >
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 600,
+                        fontSize: '0.95rem',
+                        marginBottom: '8px',
+                      }}
+                    >
+                      🌟 Combo Completo (Amor + Luto):
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        opacity: 0.8,
+                        fontSize: '0.9rem',
+                        textDecoration: 'line-through',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      De R$ 1.200
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontWeight: 700,
+                        fontSize: '1.2rem',
+                        color: '#f5b942',
+                        marginBottom: '4px',
+                      }}
+                    >
+                      Por R$ 756
+                    </Typography>
+                    <Typography
+                      sx={{
+                        fontFamily: "'Poppins', sans-serif",
+                        fontSize: '0.85rem',
+                        opacity: 0.9,
+                      }}
+                    >
+                      30% OFF em cada curso + 10% extra no combo
+                      <br />
+                      Economia total: R$ 444
+                    </Typography>
+                  </Box>
+                </Box>
+
+                <Typography
+                  variant="body2"
+                  sx={{
+                    fontFamily: "'Poppins', sans-serif",
+                    opacity: 0.9,
+                    marginBottom: '12px',
+                    fontWeight: 600,
+                  }}
+                >
+                  Para facilitar sua inscrição, oferecemos três modalidades de pagamento:
+                </Typography>
+
+                <Box sx={{ marginBottom: '16px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#f5b942',
+                    }}
+                  >
+                    1) Cartão de Crédito
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Parcelamento em até 12x</li>
+                    <li>Seguro e prático</li>
+                    <li>A inscrição é confirmada na hora</li>
+                    <li>O acesso ao curso é liberado somente na data de início das aulas</li>
+                  </Box>
+                </Box>
+
+                <Box sx={{ marginBottom: '16px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#f5b942',
+                    }}
+                  >
+                    2) PIX (à vista)
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Pagamento rápido e sem taxas</li>
+                    <li>Confirmação manual da matrícula pela equipe</li>
+                    <li>Acesso liberado apenas quando o curso iniciar</li>
+                  </Box>
+                </Box>
+
+                <Box sx={{ marginBottom: '12px' }}>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      marginBottom: '8px',
+                      color: '#f5b942',
+                    }}
+                  >
+                    3) Cartão de Débito
+                  </Typography>
+                  <Box
+                    component="ul"
+                    sx={{
+                      paddingLeft: '20px',
+                      margin: 0,
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                    }}
+                  >
+                    <li>Pagamento à vista</li>
+                    <li>Confirmação manual pela equipe</li>
+                    <li>Acesso disponibilizado somente na data de início</li>
+                  </Box>
+                </Box>
+
+                <Box
+                  sx={{
+                    marginTop: '12px',
+                    padding: '10px',
+                    backgroundColor: 'rgba(245, 185, 66, 0.1)',
+                    borderRadius: '8px',
+                    border: '1px solid rgba(245, 185, 66, 0.2)',
+                  }}
+                >
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      fontWeight: 600,
+                      fontSize: '0.9rem',
+                    }}
+                  >
+                    🔒 Importante:
+                  </Typography>
+                  <Typography
+                    sx={{
+                      fontFamily: "'Poppins', sans-serif",
+                      opacity: 0.9,
+                      fontSize: '0.9rem',
+                      marginTop: '4px',
+                    }}
+                  >
+                    A matrícula garante sua vaga. O acesso ao ambiente é liberado somente na data oficial de abertura da turma.
+                  </Typography>
+                </Box>
+              </Box>
 
               <SectionTitle>Cronograma</SectionTitle>
               <Box
