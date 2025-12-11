@@ -86,9 +86,14 @@ const NossosServicos = () => {
             lineHeight: '1.6',
           }}
         >
+          Clínica de Atendimento Psicológico. <br />
           Consultorias em Psicologia da Saúde e Hospitalar. <br />
-          Programas de suporte psicológico para profissionais e pacientes. <br />
-          Desenvolvimento de estratégias em saúde mental.
+          Cursos de Capacitação e Aperfeiçoamento em Psicologia Clínica e da Saúde. <br />
+          Especialização em Psicologia Clínica com Ênfase em Psicoterapia Baseada em Evidências (800 horas). <br />
+          Especialização em Psicologia da Saúde: com ênfase em Psicologia Hospitalar  (800 horas). <br /> 
+          Supervisão em Psicoterapia Cognitivo Comportamental e Psicologia da Saúde. <br /> 
+          Preparatório para concursos em Psicologia. <br /> 
+          Desenvolvimento de estratégias em saúde mental para empresas e órgãos públicos.
         </Typography>
       </Box>
 
@@ -153,9 +158,9 @@ const NossosServicos = () => {
             lineHeight: '1.6',
           }}
         >
-          Psicologia hospitalar: atendimento em hospitais e clínicas. <br />
-          Intervenções em saúde coletiva. <br />
-          Consultorias em políticas públicas de saúde.
+          Psicologia clínica  e Psicologia da saúde. <br />
+          Intervenções psicoterápicas e em Psicologia da Saúde. <br />
+          Consultorias em Psicologia da Saúde e Hospitalar
         </Typography>
       </Box>
 

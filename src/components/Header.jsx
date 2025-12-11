@@ -1,16 +1,26 @@
 import React, { useState } from 'react';
 import { Box, Button, Drawer, List, ListItem, IconButton } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
+import { useNavigate } from 'react-router-dom';
 import logo from '../assets/images/logo.png';
 
 const Header = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const navigate = useNavigate();
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
+  };
+
+  const goToSectionFromAnywhere = (id) => {
+    // Sempre vai para a home e, em seguida, faz scroll suave para a seção
+    navigate('/');
+    setTimeout(() => {
+      scrollToSection(id);
+    }, 150);
   };
 
   return (
@@ -46,7 +56,7 @@ const Header = () => {
             height: '70px',
             cursor: 'pointer',
           }}
-          onClick={() => scrollToSection('hero-section')}
+          onClick={() => goToSectionFromAnywhere('hero-section')}
         />
 
         {/* Menú de Navegación */}
@@ -60,12 +70,11 @@ const Header = () => {
             { text: 'Sobre Nós', id: 'about-us' },
             { text: 'Nossos Serviços', id: 'nossos-servicos' },
             { text: 'Profissionais', id: 'profissionais' },
-            { text: 'Capacitação', id: 'capacitation' },
             { text: 'Contato', id: 'footer' },
           ].map((item, idx) => (
             <Button
               key={idx}
-              onClick={() => scrollToSection(item.id)}
+              onClick={() => goToSectionFromAnywhere(item.id)}
               sx={{
                 color: '#fff',
                 textTransform: 'none',
@@ -104,7 +113,7 @@ const Header = () => {
             </Button>
           ))}
           <Button
-            onClick={() => window.open('https://faculdadeiguacu.edu.br/', '_blank')}
+            onClick={() => navigate('/workshops')}
             sx={{
               padding: '0.8rem 3rem',
               background: 'rgba(255, 255, 255, 0.3)',
@@ -158,15 +167,14 @@ const Header = () => {
               { text: 'Sobre Nós', id: 'about-us' },
               { text: 'Nossos Serviços', id: 'nossos-servicos' },
               { text: 'Profissionais', id: 'profissionais' },
-              { text: 'Capacitação', id: 'capacitation' },
               { text: 'Contato', id: 'footer' },
             ].map((item, idx) => (
               <ListItem
                 button
                 key={idx}
                 onClick={() => {
-                  scrollToSection(item.id);
                   setDrawerOpen(false);
+                  goToSectionFromAnywhere(item.id);
                 }}
                 sx={{
                   fontFamily: "'Poppins', sans-serif",
@@ -188,7 +196,7 @@ const Header = () => {
             <ListItem
               button
               onClick={() => {
-                window.open('https://faculdadeiguacu.edu.br/', '_blank');
+                navigate('/workshops');
                 setDrawerOpen(false);
               }}
               sx={{

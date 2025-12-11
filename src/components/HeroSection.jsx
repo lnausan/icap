@@ -3,6 +3,14 @@ import { Box, Typography, Button } from '@mui/material';
 import background from '../assets/images/header-background.jpg';
 
 const HeroSection = () => {
+  // Función para desplazar hacia la sección "Nossos Serviços"
+  const scrollToNossosServicos = () => {
+    const element = document.getElementById('nossos-servicos');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <Box
       id="hero-section"
@@ -41,10 +49,11 @@ const HeroSection = () => {
           lineHeight: { xs: '1.4', sm: '1.6', md: '1.8' }, // Espaciado entre líneas
         }}
       >
-        Desenvolvemos profissionais e transformamos vidas com excelência em psicoterapia e capacitação.
+        Desenvolvemos profissionais e transformamos vidas com excelência nas áreas de psicoterapia e psicologia da saúde.
       </Typography>
       <Button
         variant="contained"
+        onClick={scrollToNossosServicos}
         sx={{
           marginTop: '2rem',
           background: 'rgba(255, 255, 255, 0.3)',
@@ -55,8 +64,14 @@ const HeroSection = () => {
           fontWeight: 'bold',
           fontFamily: "'Poppins', sans-serif",
           fontSize: { xs: '0.9rem', sm: '1rem', md: '1.2rem' }, // Tamaño adaptable
-          '&:hover': {
-            background: 'rgba(255, 255, 255, 0.5)',
+          outline: 'none',  // Elimina el contorno predeterminado
+          boxShadow: 'none', // Elimina el efecto de sombra
+          '&:focus': {
+          outline: 'none',  // Evita el contorno negro en foco
+           boxShadow: 'none', // Evita el efecto de sombreado
+    },
+    '&:hover': {
+      background: 'rgba(255, 255, 255, 0.5)',
           },
         }}
       >

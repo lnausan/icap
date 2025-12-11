@@ -30,7 +30,7 @@ const Profissionais = () => {
           display: 'flex',
           flexDirection: { xs: 'column', md: 'row' },
           alignItems: { xs: 'center', md: 'flex-start' },
-          justifyContent: { xs: 'center', md: 'flex-start' },
+          justifyContent: 'center',
           width: '100%',
           textAlign: { xs: 'center', md: 'left' },
         }}
@@ -49,8 +49,9 @@ const Profissionais = () => {
               fontWeight: 900,
               fontFamily: "'Poppins', sans-serif",
               marginBottom: '1rem',
-              fontSize: { xs: '1.2rem', sm: '1.5rem', md: '1.8rem' },
-              position: 'relative',
+              fontSize: { xs: '1.5rem', sm: '1.8rem', md: '2rem' },
+              textAlign: 'center',
+              position: 'relative', // Necesario para aplicar el efecto
               '&:hover::after': {
                 content: '""',
                 position: 'absolute',
@@ -73,7 +74,7 @@ const Profissionais = () => {
               },
             }}
           >
-            Equipe Docente e Especialistas
+            Profissionais altamente qualificados
           </Typography>
           <Typography
             sx={{
@@ -81,56 +82,14 @@ const Profissionais = () => {
               lineHeight: '1.6',
               marginBottom: '2rem',
               fontFamily: "'Poppins', sans-serif",
+              textAlign: 'center',
             }}
           >
-            Formação Acadêmica: Especialização em Psicologia da Saúde, Psicologia Hospitalar, entre outras áreas.
+            Psicoterapeutas baseados em evidências.
             <br />
-            Experiência Profissional: Atuação em hospitais, clínicas e projetos de saúde pública.
+            Docentes 100% mestres ou doutores.
             <br />
-            Diferenciais: Certificações, publicações, e participações em eventos científicos.
-          </Typography>
-          <Typography
-            variant="h4"
-            sx={{
-              fontWeight: 900,
-              fontFamily: "'Poppins', sans-serif",
-              marginBottom: '1rem',
-              fontSize: { xs: '1.2rem', sm: '1.5rem', md: '1.8rem' },
-              position: 'relative',
-              '&:hover::after': {
-                content: '""',
-                position: 'absolute',
-                bottom: '-4px',
-                left: 0,
-                width: '100%',
-                height: '2px',
-                backgroundColor: '#ffffff',
-                transition: 'width 0.3s ease-in-out',
-              },
-              '&::after': {
-                content: '""',
-                position: 'absolute',
-                bottom: '-4px',
-                left: 0,
-                width: '0',
-                height: '2px',
-                backgroundColor: '#ffffff',
-                transition: 'width 0.3s ease-in-out',
-              },
-            }}
-          >
-            Por Que Escolher Nossa Equipe?
-          </Typography>
-          <Typography
-            sx={{
-              fontSize: { xs: '0.9rem', sm: '1rem', md: '1.2rem' },
-              lineHeight: '1.6',
-              fontFamily: "'Poppins', sans-serif",
-            }}
-          >
-            Experiência prática em saúde mental e hospitalar.
-            <br />
-            Compromisso com o desenvolvimento ético e científico.
+            Soluções baseadas nas melhores práticas científicas e éticas.
           </Typography>
         </Box>
 
@@ -167,16 +126,37 @@ const Profissionais = () => {
               }}
             />
           </a>
-          {/* Firma debajo de la foto */}
+          {/* Firma y descripción debajo de la foto */}
           <Typography
             sx={{
               fontFamily: "'Sacramento', cursive",
-              fontSize: { xs: '1.2rem', sm: '1.5rem', md: '1.5rem' },
+              fontSize: { xs: '1rem', sm: '1.4rem', md: '1.6rem' }, // Aumentado
               marginTop: '1rem',
               color: '#ffffff',
             }}
           >
-            Cristiano Oliveira
+            Cristiano Pereira de Oliveira
+          </Typography>
+          <Typography
+            sx={{
+              fontFamily: "'Poppins', sans-serif",
+              fontSize: { xs: '0.5rem', sm: '0.7rem', md: '0.8rem' }, // Detalles más pequeños
+              textAlign: 'center',
+              marginTop: '0.5rem',
+              lineHeight: '1.4',
+            }}
+          >
+            CRP 07/ 20.477
+            <br />
+            Especialista em Psico-Oncologia e Psicoterapia Cognitivo Comportamental
+            <br />
+            Especialista em Psicologia Hospitalar e Psicologia Clínica pelo CFP
+            <br />
+            Mestre em Psicologia Clínica pela PUCRS
+            <br />
+            Diretor do Instituto de Capacitação e Atendimento em Psicoterapia iCAP
+            <br />
+            Docente do Curso de Psicologia da Atitus Educação - Porto Alegre
           </Typography>
         </Box>
       </Box>
