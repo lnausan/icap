@@ -1,4 +1,3 @@
-import React from 'react';
 import { Box, Typography, Button, Grid } from '@mui/material';
 import TrendingUpIcon from '@mui/icons-material/TrendingUp';
 import GroupsIcon from '@mui/icons-material/Groups';

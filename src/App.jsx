@@ -1,4 +1,3 @@
-import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
@@ -6,7 +5,6 @@ import AboutUs from './components/AboutUs';
 import NossosServicos from './components/NossosServicos';
 import Profissionais from './components/Profissionais'; // Importa el componente
 import CTASection from './components/CTASection';
-import Founders from './components/Founders';
 import Footer from './components/Footer';
 import Workshops from './components/Workshops';
 import Mentoria from './components/Mentoria';

@@ -1,4 +1,3 @@
-import React from 'react';
 import { Box, Typography } from '@mui/material';
 import backgroundImage from '../assets/images/about-us-bg.jpg';
 

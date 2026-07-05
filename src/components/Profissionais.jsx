@@ -1,4 +1,3 @@
-import React from 'react';
 import { Box, Typography } from '@mui/material';
 import backgroundImage from '../assets/images/about-us-bg.jpg'; // Imagen de fondo
 import professionalImage from '../assets/images/professional.jpg'; // Imagen del profesional
@@ -85,8 +84,6 @@ const Profissionais = () => {
               textAlign: 'center',
             }}
           >
-            Psicoterapeutas baseados em evidências.
-            <br />
             Docentes 100% mestres ou doutores.
             <br />
             Soluções baseadas nas melhores práticas científicas e éticas.

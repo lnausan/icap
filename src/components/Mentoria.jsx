@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types */
 import { useEffect } from 'react';
-import { Box, Typography, Grid, Chip, Button } from '@mui/material';
+import { Box, Typography, Grid, Button } from '@mui/material';
 
 const SectionTitle = ({ children }) => (
   <Typography
@@ -78,6 +78,8 @@ const Mentoria = () => {
             padding: { xs: '20px', md: '28px' },
             border: '1px solid rgba(255, 255, 255, 0.08)',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Typography
@@ -116,7 +118,7 @@ const Mentoria = () => {
             },
             {
               title: 'Integração de modelos contemporâneos',
-              description: 'Trabalhamos intervenções da Terapia Cognitivo-Comportamental (TCC), Terapia Focada nas Emoções (TFE) e Terapia de Aceitação e Compromisso (ACT), além de princípios de neurociência afetiva e clínica.',
+              description: 'Trabalhamos intervenções da Terapia Cognitivo-Comportamental (TCC).',
             },
             {
               title: 'Desenvolvimento do raciocínio clínico',
@@ -135,6 +137,10 @@ const Mentoria = () => {
                   borderRadius: '10px',
                   padding: '16px',
                   height: '100%',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  position: 'relative',
+                  zIndex: 1,
                 }}
               >
                 <Typography
@@ -170,6 +176,8 @@ const Mentoria = () => {
             borderRadius: '10px',
             padding: '16px',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Box
@@ -185,7 +193,7 @@ const Mentoria = () => {
             <li>Formulação de caso atualizada e aprofundada</li>
             <li>Manejo clínico em situações complexas</li>
             <li>Direcionamento terapêutico baseado em evidências</li>
-            <li>Estratégias de intervenção TCC, ACT e TFE</li>
+            <li>Estratégias de intervenção TCC</li>
             <li>Leitura crítica de modelos e escolhas clínicas</li>
             <li>Construção e fortalecimento da identidade profissional</li>
             <li>Segurança técnica para conduzir processos terapêuticos</li>
@@ -201,6 +209,8 @@ const Mentoria = () => {
             borderRadius: '10px',
             padding: '16px',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Box
@@ -241,6 +251,8 @@ const Mentoria = () => {
             borderRadius: '10px',
             padding: '16px',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Typography
@@ -277,6 +289,11 @@ const Mentoria = () => {
                     borderRadius: '8px',
                     padding: '12px',
                     marginBottom: '8px',
+                    minHeight: '120px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    position: 'relative',
+                    zIndex: 1,
                   }}
                 >
                   <Typography
@@ -352,6 +369,8 @@ const Mentoria = () => {
             borderRadius: '10px',
             padding: '16px',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Typography
@@ -399,6 +418,8 @@ const Mentoria = () => {
             borderRadius: '10px',
             padding: '16px',
             marginBottom: '24px',
+            position: 'relative',
+            zIndex: 1,
           }}
         >
           <Typography
@@ -488,3 +509,5 @@ const Mentoria = () => {
 };
 
 export default Mentoria;
+
+
